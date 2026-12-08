@@ -12,5 +12,5 @@ Era um lindo dia para um piquenique.
 
 - were
 
-Eles estavam esperando do lado de fora da loja antes
+Eles estavam esperando do lado de fora da loja 
 Estávamos muito cansados ​​depois da longa 
