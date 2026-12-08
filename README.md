@@ -13,4 +13,4 @@ Era um lindo dia para um piquenique.
 - were
 
 Eles estavam esperando do lado de fora da loja antes
-Estávamos muito cansados ​​depois da longa viagem.  
+Estávamos muito cansados ​​depois da longa 
