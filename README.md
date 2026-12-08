@@ -14,4 +14,4 @@ Era um lindo dia para um piquenique.
 
 Eles estavam esperando do lado de fora da loja antes
 Estávamos muito cansados ​​depois da longa viagem.  
-As crianças estavam
+As crianças
