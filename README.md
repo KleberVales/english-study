@@ -16,7 +16,7 @@ Eles estavam esperando do lado de fora da loja antes de ela abrir.
 Estávamos muito cansados ​​depois da longa viagem.  
 As crianças estavam brincando no jardim.  
 Você tinha razão sobre o tempo.  
-Se eu fosse você, aceitaria o emprego.
+Se eu fosse você, aceitaria
 
 
 
