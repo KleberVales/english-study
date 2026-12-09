@@ -9,5 +9,3 @@ O filme foi mais longo do que eu esperava.
 Eu estava no parque ontem à tarde.  
 Ele foi a primeira pessoa a chegar à festa.  
 Era um lindo dia para um piquenique.
-
-- were
