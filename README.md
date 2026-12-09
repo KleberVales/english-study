@@ -12,4 +12,4 @@ Era um lindo dia para um piquenique.
 
 - were
 
-Eles estavam esperando do lado
+Eles estavam esperando
