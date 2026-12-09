@@ -7,4 +7,4 @@
 Ela estava lendo um livro quando as luzes se apagaram.  
 O filme foi mais longo do que eu esperava.  
 Eu estava no parque ontem à tarde.  
-Ele foi
+Ele 
