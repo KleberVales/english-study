@@ -11,5 +11,3 @@ Ele foi a primeira pessoa a chegar à festa.
 Era um lindo dia para um piquenique.
 
 - were
-
-Eles 
