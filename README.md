@@ -16,7 +16,7 @@
 
 - on Monday
 - on the table
-- 9. on my birthday
+- on my birthday
 
 
 
