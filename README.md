@@ -22,7 +22,7 @@
 
 - at noon
 - at the airport
-- at the
+- at the weekend
 
 
 
