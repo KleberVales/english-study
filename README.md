@@ -8,8 +8,7 @@
 
 ### IN (enclosed spaces, spaces, longer periods)
 
-- 4. in
-
+- 4. in the
 
 
 
