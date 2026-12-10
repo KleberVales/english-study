@@ -10,6 +10,8 @@
 
 - in the morning
 - in the kitchen
+- in July
+
 
 
 
