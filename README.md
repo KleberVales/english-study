@@ -31,5 +31,3 @@
 - in the car
 - in winter
 - in Brazil
-
-### ON
