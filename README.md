@@ -23,5 +23,4 @@
 - at noon
 - at the airport
 - at the weekend
-- at school
-
+-
