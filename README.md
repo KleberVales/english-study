@@ -15,7 +15,7 @@
 ### ON (days, dates, surfaces)
 
 - on Monday
-- 8. on the table
+- on the table
 
 
 
