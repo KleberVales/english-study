@@ -35,4 +35,4 @@
 ### ON
 
 - on the first of May
-- on the
+- on
