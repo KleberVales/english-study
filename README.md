@@ -33,5 +33,3 @@
 - in Brazil
 
 ### ON
-
-- on
