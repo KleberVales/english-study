@@ -26,5 +26,3 @@
 - at school
 
 ### IN
-
-- in 
