@@ -12,7 +12,8 @@
 - in the kitchen
 - in July
 
-### ON (days, dates, 
+### ON (days, dates, surfaces)
+
 
 
 
