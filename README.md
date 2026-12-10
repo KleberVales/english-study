@@ -16,6 +16,3 @@
 
 - on Monday
 - on the table
-- on my 
-
-
