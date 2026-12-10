@@ -34,7 +34,7 @@
 
 ### ON
 
-- 9. on the first of May
+- on the first of May
 
 
 
