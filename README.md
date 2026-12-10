@@ -4,4 +4,4 @@
 
 - was
   
-Ela estava lendo um 
+Ela estava lendo
