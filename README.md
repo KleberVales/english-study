@@ -13,5 +13,3 @@
 - in July
 
 ### ON (days, dates, surfaces)
-
-- on
