@@ -4,4 +4,4 @@
 
 - was
   
-Ela estava lendo um livro quando as luzes
+Ela estava lendo um livro quando as 
