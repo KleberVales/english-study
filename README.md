@@ -14,4 +14,4 @@
 
 ### ON (days, dates, surfaces)
 
-- on Monday
+- on
