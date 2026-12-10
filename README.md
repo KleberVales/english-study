@@ -12,4 +12,4 @@
 - in the kitchen
 - in July
 
-### ON (days
+### ON
