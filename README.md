@@ -29,7 +29,7 @@
 
 - in 2026
 - in the car
-- 7. in winter
+- in winter
 
 
 
