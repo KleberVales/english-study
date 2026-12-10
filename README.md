@@ -35,7 +35,7 @@
 ### ON
 
 - on the first of May
-- on the second floor
+- on the second
 
 
 
