@@ -4,4 +4,4 @@
 
 - was
   
-Ela estava
+Ela 
