@@ -6,6 +6,5 @@
 - at the bus stop
 - at night
 
-### IN (enclosed spaces, spaces, longer periods)
-
+### IN (enclosed spaces, spaces, longer
 
