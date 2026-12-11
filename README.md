@@ -1,6 +1,6 @@
 # english-study
 
 - I could hear the music from the next room.
-- She
+- She could
 
 
