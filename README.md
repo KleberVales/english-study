@@ -7,7 +7,8 @@
 - He said he could help me move on Saturday.
 - If I had more time, I could learn to play the piano.
 - It could rain later, so take an umbrella.
-- Could I borrow your pen for
+- Could I borrow your pen for a moment?
+
 
 
 
