@@ -9,5 +9,4 @@
 ### IN (enclosed spaces, spaces, longer periods)
 
 - in the morning
-- in the kitchen
-- in
+- in the
