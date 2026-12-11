@@ -1,4 +1,4 @@
 # english-study
 
-I could
+I could hear the
 
