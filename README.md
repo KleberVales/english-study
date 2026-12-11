@@ -1,3 +1,3 @@
 # english-study
 
-### AT (specific points, times, places)
+### AT (specific points, times
