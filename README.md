@@ -1,4 +1,4 @@
 # english-study
 
 - I could hear the music from the next room.
-- She could swim befo
+- She could swim be
