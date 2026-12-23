@@ -4,4 +4,3 @@
 - She could swim before she turned five.
 - Could you please pass me the salt?
 - We could go to the beach this weekend if the weather is nice.
-- He
