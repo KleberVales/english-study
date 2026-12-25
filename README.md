@@ -1,3 +1,3 @@
 # english-study
 
-- I cou
+- I
