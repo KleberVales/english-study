@@ -1,3 +1,3 @@
 # english-study
 
-- I could he
+- I could
