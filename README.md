@@ -1,3 +1,3 @@
 # english-study
 
-- I could hear the music fr
+- I could hear the music
