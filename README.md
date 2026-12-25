@@ -1,3 +1,3 @@
 # english-study
 
-- I could hear the
+- I could hear
